@@ -1,0 +1,5 @@
+# WojakCoin seed & private key converter
+mnemonic>=0.20
+ecdsa>=0.18
+base58>=2.1
+pycryptodome>=3.15
